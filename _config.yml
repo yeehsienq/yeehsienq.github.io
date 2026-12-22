@@ -26,11 +26,11 @@ author:
   avatar           : "yeehsien_profile_square.jpg"
   name             : "Yee Hsien Quek"
   pronouns         : # example: "she/her"  
-  bio              : "Scientific Assistant, Computational Robotics Lab, ETH Zürich. <br>Incoming PhD Student, Department of Civil and Environmental Engineering, National University of Singapore"
-  location         : "Switzerland"
-  employer         : "ETH Zürich"
-  uri              : # URL
-  email            : "yeehsien.quek@inf.ethz.ch" 
+  bio              : "PhD Student, Department of Civil and Environmental Engineering, National University of Singapore"
+  location         : "Singapore"
+  employer         : "National University of Singapore"
+  uri              : # example
+  email            : "yeehsienq@u.nus.edu" 
 
   # Academic websites
   academia         : # URL

@@ -13,6 +13,9 @@ var $hlinks = $('#site-nav .hidden-links');
 
 var breaks = [];
 
+// SCSS SETTINGS - should be the same as $large in /_sass/_themes.scss
+var scssLarge = 925;  // pixels (compiled to em in the CSS); the sidebar moves beside the content from this width
+
 function updateNav() {
 
   var availableSpace = $btn.hasClass('hidden') ? $nav.width() : $nav.width() - $btn.width() - 30;
@@ -61,10 +64,10 @@ function updateNav() {
   // update masthead height and the body/sidebar top padding
   var mastheadHeight = $('.masthead').height();
   $('body').css('padding-top', mastheadHeight + 'px');
-  if ($(".author__urls-wrapper button").is(":visible")) {
-    $(".sidebar").css("padding-top", "");
-  } else {
+  if (window.matchMedia("(min-width: " + scssLarge / 16 + "em)").matches) {
     $(".sidebar").css("padding-top", mastheadHeight + "px");
+  } else {
+    $(".sidebar").css("padding-top", "");
   }
 
 }
