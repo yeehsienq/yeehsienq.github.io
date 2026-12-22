@@ -23,6 +23,18 @@
     @include suffix(2 of 12);
   }
 
+  // The fixed sidebar ($sidebar-width) is wider than its 2 grid columns. In the
+  // narrow container, move one column of the right margin to the left to clear it.
+  @media screen and (min-width: $sidebar-screen-min-width) {
+    @include prefix(1.5 of 12);
+    @include suffix(1 of 12);
+  }
+
+  @include breakpoint($x-large) {
+    @include prefix(0.5 of 12);
+    @include suffix(2 of 12);
+  }
+
   .page__inner-wrap {
     @include full();
 
@@ -427,6 +439,15 @@
   float: left;
 
   @include breakpoint($large) {
+    @include pre(2.5 of 12);
+  }
+
+  // Stay aligned with .page, which shifts right to clear the fixed sidebar
+  @media screen and (min-width: $sidebar-screen-min-width) {
+    @include pre(3.5 of 12);
+  }
+
+  @include breakpoint($x-large) {
     @include pre(2.5 of 12);
   }
 

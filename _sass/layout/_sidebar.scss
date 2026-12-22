@@ -37,6 +37,13 @@
     }
   }
 
+  // Once fixed, the sidebar is out of the grid: size it to its longest line
+  // rather than to its 2 columns, which cut that line off. The content is
+  // moved clear of it in .page, .archive and .page__related.
+  @media screen and (min-width: $sidebar-screen-min-width) {
+    width: $sidebar-width;
+  }
+
   @include breakpoint($x-large) {
     max-width: $sidebar-link-max-width;
     padding-right: 0;

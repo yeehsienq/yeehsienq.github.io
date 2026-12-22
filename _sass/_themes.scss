@@ -63,6 +63,7 @@ $x-large                    : 1280px !default;
 $right-sidebar-width-narrow : auto;
 $right-sidebar-width        : auto;
 $right-sidebar-width-wide   : auto;
+$sidebar-width              : 13em;   // author sidebar once it is fixed beside the content; fits its longest line (the employer)
 
 $susy: (
     columns: 12,
